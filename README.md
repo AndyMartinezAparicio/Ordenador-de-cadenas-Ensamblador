@@ -36,7 +36,7 @@ Fue desarrollado en **Free Pascal** con **ensamblador en línea (inline assembly
 
 ## 🏗 Arquitectura
 
-El proyecto está estructurado en un programa principal que orchestras cinco procedimientos en ensamblador:
+El proyecto está estructurado en un programa principal que orquesta cinco procedimientos en ensamblador:
 
 * **Programa principal** → Control de flujo, entrada/salida
 * **Procedimientos asm** → Lógica de procesamiento de cadenas
@@ -45,7 +45,11 @@ El proyecto está estructurado en un programa principal que orchestras cinco pro
 
 ## 🖥 Funcionamiento del Programa
 
-El programa solicita una frase al usuario y la procesa mediante algoritmos implementados en ensamblador:
+El programa solicita una frase al usuario y la procesa mediante algoritmos implementados en ensamblador. Ejecución real del programa:
+
+<p align="center">
+  <img src="docs/capturas/ordenador.png" alt="Ejecución: 'El niño come piña en Ávila' se convierte en 'aceilmnñopv'" width="640">
+</p>
 
 ```
 Ingrese una frase: Hola Mundo
@@ -68,7 +72,7 @@ El texto pasa por **5 etapas** de procesamiento:
 
 | Procedimiento            | Función                                                                 |
 | ----------------------- | ----------------------------------------------------------------------- |
-| `levantar_a_minusculas_sin_tildes` | Convierte mayúsculas a minúsculas y elimina tildes |
+| `llevar_a_minusculas_sin_tildes` | Convierte mayúsculas a minúsculas y elimina tildes |
 | `validar_letras`        | Filtra la cadena dejando solo letras válidas                          |
 | `ordenar_cadena`        | Ordena las letras alfabéticamente (algoritmo burbuja)                |
 | `quitar_dobles`         | Elimina letras duplicadas consecutivas                                |
